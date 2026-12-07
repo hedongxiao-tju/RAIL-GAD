@@ -28,9 +28,9 @@ This release was tested with Python 3.9.23 and the following package versions.
 
 ## Datasets
 
-The preprocessed datasets are stored in `data/`.
+The datasets are stored in `data/`.
 
-Additionally, Amazon-fraud and Yelpchi-fraud datasets can be downloaded from [https://github.com/YingtongDou/CARE-GNN](https://github.com/YingtongDou/CARE-GNN) .  
+Additionally, Amazon and Yelpchi datasets can be downloaded from [https://github.com/YingtongDou/CARE-GNN](https://github.com/YingtongDou/CARE-GNN) .  
 
 | Target domain | File |
 | --- | --- |
